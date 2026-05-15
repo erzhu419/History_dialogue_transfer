@@ -1,0 +1,3 @@
+display_name: Codex History Migrator
+short_description: Migrate Codex App history safely.
+default_prompt: Migrate external Claude or VS Code Codex history into Codex App projects. Start with a dry-run, then back up and execute only after confirming the mapping.
